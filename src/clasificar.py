@@ -31,7 +31,7 @@ SECTORES = {
     "industria": ("Industria y fabricación", range(10, 34)),
     "energia": ("Energía, agua y residuos", range(35, 40)),
     "construccion": ("Construcción e instalaciones", range(41, 44)),
-    "comercio": ("Comercio y reparación de vehículos", range(45, 48)),
+    "comercio": ("Comercio", range(45, 48)),
     "transporte": ("Transporte y logística", range(49, 54)),
     "hosteleria": ("Hostelería y alojamiento", range(55, 57)),
     "tecnologia": ("Tecnología, información y medios", range(58, 64)),
@@ -42,6 +42,7 @@ SECTORES = {
     "educacion": ("Educación y formación", range(85, 86)),
     "salud": ("Salud y servicios sociales", range(86, 89)),
     "ocio": ("Ocio, cultura y deporte", range(90, 94)),
+    "talleres": ("Talleres y reparación", range(95, 96)),
     "personales": ("Servicios personales (estética, peluquería…)", range(94, 97)),
 }
 HOLDING = "holding"
@@ -55,8 +56,8 @@ def sector_de_division(div: int) -> str | None:
 def sector_de_codigo(cod: str) -> str | None:
     if cod.startswith("642") or cod.startswith("643"):
         return HOLDING
-    if cod[:2] == "95" and cod[:3] == "953":
-        return "comercio"  # CNAE-2025: reparación de vehículos (95.3), antes en el grupo 45
+    if cod[:3] == "452" or cod[:2] == "95":
+        return "talleres"  # talleres de vehículos (45.2 en CNAE-2009, 95.3 en CNAE-2025) y otras reparaciones (95)
     if cod == "4110":
         return "inmobiliaria"  # promoción inmobiliaria: CNAE-2009 la pone en construcción; para el lector es inmobiliaria
     return sector_de_division(int(cod[:2]))
@@ -82,7 +83,7 @@ CLAVES = {
     "inmobiliaria": r"actividad inmobiliaria|(compraventa|adquisicion|promocion)[^.;]{0,60}(inmuebles|fincas)|inmobiliari|inmuebles|arrendamiento de (viviendas|locales|inmuebles|bienes)|alquiler de (viviendas|locales|inmuebles)|promocion inmobiliaria|compraventa de (fincas|viviendas|inmuebles)|fincas rusticas|\bsolares\b",
     "hosteleria": r"establecimientos? de restauracion|restauracion colectiva|puestos de comida|comedores|restaurant|\bbares?\b|cafeter|hosteler|catering|alojamiento|hotel|hostal|apartamentos turistic|viviendas? de uso turistic|vivienda turistica|albergue|camping|comidas|bebidas",
     "tecnologia": r"\bdrones\b|plataformas? tecnologic|soluciones digitales|software|informatic|programac|aplicaciones (moviles|informaticas|web)|desarrollo web|paginas web|plataformas? digital|inteligencia artificial|telecomuni?c|\bedicion|audiovisual|produccion (de )?(video|cine|contenido)|videojuego|ciberseguridad|hosting",
-    "profesionales": r"investigacion,? desarrollo|i\+?d\+?i|consultor|asesor|asesoramiento|ingenieria|arquitectura|juridic|abogad|abogacia|contabilidad|fiscal|auditor|gestoria|publicidad|marketing|diseno grafico|diseno de interiores|fotograf|traduccion|investigacion|veterinari|estudios de mercado|relaciones publicas",
+    "profesionales": r"investigacion,? desarrollo|\bi d i\b|consultor|asesor|asesoramiento|ingenieria|arquitectura|juridic|abogad|abogacia|contabilidad|fiscal|auditor|gestoria|publicidad|marketing|diseno grafico|diseno de interiores|fotograf|traduccion|investigacion|veterinari|estudios de mercado|relaciones publicas",
     "servicios_empresa": r"alquiler (directo |temporal |operativo )?de (autocaravanas|coches|furgonetas|motocicletas|vehiculos|maquinaria|equipos|baterias)|sin conductor|limpieza|seguridad privada|vigilancia|agencias? de viajes|alquiler de (vehiculos|maquinaria|equipos|coches)|renting|trabajo temporal|seleccion de personal|centros? de llamadas|organizacion de (eventos|convenciones)|jardineria|mantenimiento de edificios|servicios administrativos",
     "transporte": r"transporte|mensajeria|paqueteria|logistic|almacenaje|almacenamiento|mudanzas|\btaxis?\b|vtc|reparto|distribucion de mercancias",
     "salud": r"clinic|servicios sanitarios|centros? sanitari|asistencia sanitaria|actividades sanitarias|\bmedic(o|a|os|as)\b|medicina|dental|odontolog|fisioterap|psicolog|enfermer|farmac|(?<!fibra )\bopticas?\b|podolog|nutricion|residencias? (de|para) (mayores|ancianos|personas)|geriatr|asistencia (social|domiciliaria)|atencion a la dependencia|personas dependientes|cuidado de (personas|mayores)",
@@ -93,7 +94,8 @@ CLAVES = {
     "industria": r"reparacion,? (revision,? )?(y )?mantenimiento (preventivo y correctivo )?de maquinaria|fabricacion|elaboracion de|manufactur|industrial|taller de|carpinteria metalica|metalurg|textil|confeccion|imprenta|artes graficas|envasado|transformacion de",
     "energia": r"energia|renovable|fotovoltaic|\bsolar\b|eolic|generacion de electricidad|gestion de residuos|reciclaje|tratamiento de aguas|biomasa|hidrogeno",
     "finanzas": r"(?<!no )(?<!salvo el )(?<!excepto el )(?<!excluido el )financier|seguros|correduria|credito|inversion en|capital riesgo|criptoactiv|prestamos",
-    "comercio": r"(comercializacion|compraventa|compra venta|venta|distribucion|importacion|exportacion)( y [a-z]+)?( al por (mayor|menor))? de (toda clase de |todo tipo de )?(productos|articulos|bienes(?! inmuebles| inmobiliarios| raices)|mercancias|prendas|alimentos|maquinaria|equipos|recambios|materiales|muebles|vinos)|comercio,? (tanto )?al (por )?(menor|mayor)|tienda|venta al por|venta minorista|venta mayorista|venta online|comercio electronico|e commerce|importacion|exportacion|supermercado|ferreteria|concesionario|vehiculos de motor|reparacion (y mantenimiento )?(integral )?(de )?(toda clase de )?vehiculos|reparacion y mantenimiento de vehiculos|mantenimiento integral, mecanica|chapa y pintura|taller mecanico",
+    "comercio": r"(comercializacion|compraventa|compra venta|venta|distribucion|importacion|exportacion)( y [a-z]+)?( al por (mayor|menor))? de (toda clase de |todo tipo de )?(productos|articulos|bienes(?! inmuebles| inmobiliarios| raices)|mercancias|prendas|alimentos|maquinaria|equipos|recambios|materiales|muebles|vinos)|comercio,? (tanto )?al (por )?(menor|mayor)|tienda|venta al por|venta minorista|venta mayorista|venta online|comercio electronico|e commerce|importacion|exportacion|supermercado|ferreteria|concesionario|vehiculos de motor",
+    "talleres": r"reparacion (y mantenimiento )?(integral )?(de )?(toda clase de )?(vehiculos|automoviles|motocicletas|ordenadores|electrodomesticos|moviles)|reparacion y mantenimiento de vehiculos|mantenimiento integral (y )?mecanica|chapa y pintura|taller mecanico|talleres? de (reparacion|automocion)|neumaticos",
 }
 # «Débiles»: aparecen en casi cualquier objeto social; solo cuentan si no hay nada más.
 DEBILES = {"comercio": r"comercializacion|compraventa|compra venta|venta de|distribucion"}
