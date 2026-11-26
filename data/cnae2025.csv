@@ -1,0 +1,1061 @@
+codigo,seccion,titulo
+A,A,"AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+01,A,"Agricultura, ganadería, caza y servicios relacionados con las mismas"
+011,A,Cultivos no perennes
+0111,A,"Cultivo de cereales, distintos de arroz, leguminosas y oleaginosas"
+0112,A,Cultivo de arroz
+0113,A,"Cultivo de hortalizas, raíces y tubérculos"
+0114,A,Cultivo de caña de azúcar
+0115,A,Cultivo de tabaco
+0116,A,Cultivo de plantas para fibras textiles
+0119,A,Otros cultivos no perennes
+012,A,Cultivos perennes
+0121,A,Cultivo de la vid
+0122,A,Cultivo de frutos tropicales y subtropicales
+0123,A,Cultivo de cítricos
+0124,A,Cultivo de frutos con hueso y pepitas
+0125,A,Cultivo de otros árboles y arbustos frutales y frutos secos
+0126,A,Cultivo de frutos oleaginosos
+0127,A,Cultivo de plantas para bebidas
+0128,A,"Cultivo de especias, plantas aromáticas, medicinales y farmacéuticas"
+0129,A,Otros cultivos perennes
+013,A,Propagación de plantas
+0130,A,Propagación de plantas
+014,A,Producción ganadera
+0141,A,Explotación de ganado bovino para la producción de leche
+0142,A,Explotación de otro ganado bovino y búfalos
+0143,A,Explotación de caballos y otros equinos
+0144,A,Explotación de camellos y otros camélidos
+0145,A,Explotación de ganado ovino y caprino
+0146,A,Explotación de ganado porcino
+0147,A,Avicultura
+0148,A,Otras explotaciones de ganado
+015,A,Producción agrícola combinada con la producción ganadera
+0150,A,Producción agrícola combinada con la producción ganadera
+016,A,"Actividades de apoyo a la agricultura, a la ganadería y de preparación posterior a la cosecha"
+0161,A,Actividades de apoyo a la agricultura
+0162,A,Actividades de apoyo a la ganadería
+0163,A,Actividades de preparación posterior a la cosecha y tratamiento de semillas para reproducción
+017,A,"Caza, captura de animales y servicios relacionados"
+0170,A,"Caza, captura de animales y servicios relacionados"
+02,A,Silvicultura y explotación forestal
+021,A,Silvicultura y otras actividades forestales
+0210,A,Silvicultura y otras actividades forestales
+022,A,Explotación de la madera
+0220,A,Explotación de la madera
+023,A,"Recolección de productos silvestres, excepto madera"
+0230,A,"Recolección de productos silvestres, excepto madera"
+024,A,Servicios de apoyo a la silvicultura
+0240,A,Servicios de apoyo a la silvicultura
+03,A,Pesca y acuicultura
+031,A,Pesca
+0311,A,Pesca marina
+0312,A,Pesca en agua dulce
+032,A,Acuicultura
+0321,A,Acuicultura marina
+0322,A,Acuicultura en agua dulce
+033,A,Actividades de apoyo a la pesca y la acuicultura
+0330,A,Actividades de apoyo a la pesca y la acuicultura
+B,B,INDUSTRIAS EXTRACTIVAS
+05,B,"Extracción de antracita, hulla, y lignito"
+051,B,Extracción de antracita y hulla
+0510,B,Extracción de antracita y hulla
+052,B,Extracción de lignito
+0520,B,Extracción de lignito
+06,B,Extracción de crudo de petróleo y gas natural
+061,B,Extracción de crudo de petróleo
+0610,B,Extracción de crudo de petróleo
+062,B,Extracción de gas natural
+0620,B,Extracción de gas natural
+07,B,Extracción de minerales metálicos
+071,B,Extracción de minerales de hierro
+0710,B,Extracción de minerales de hierro
+072,B,Extracción de minerales metálicos no férreos
+0721,B,Extracción de minerales de uranio y torio
+0729,B,Extracción de otros minerales metálicos no férreos
+08,B,Otras industrias extractivas
+081,B,"Extracción de piedra, arena y arcilla"
+0811,B,"Extracción de piedra ornamental, piedra caliza, yeso, pizarra y otras piedras"
+0812,B,Extracción de gravas y arenas y extracción de arcilla y caolín
+089,B,Industrias extractivas n.c.o.p.
+0891,B,Extracción de minerales para productos químicos y fertilizantes
+0892,B,Extracción de turba
+0893,B,Extracción de sal
+0899,B,Otras industrias extractivas n.c.o.p.
+09,B,Actividades de apoyo a las industrias extractivas
+091,B,Actividades de apoyo a la extracción de petróleo y gas natural
+0910,B,Actividades de apoyo a la extracción de petróleo y gas natural
+099,B,Actividades de apoyo a otras industrias extractivas
+0990,B,Actividades de apoyo a otras industrias extractivas
+C,C,INDUSTRIA MANUFACTURERA
+10,C,Industria alimentaria
+101,C,Procesado y conservación de carne y elaboración de productos cárnicos
+1011,C,"Procesado y conservación de carne, excepto volatería"
+1012,C,Procesado y conservación de volatería
+1013,C,Elaboración de productos cárnicos y de volatería
+102,C,"Procesado y conservación de pescados, crustáceos y moluscos"
+1021,C,"Procesado de pescados, crustáceos y moluscos"
+1022,C,Fabricación de conservas de pescado
+103,C,Procesado y conservación de frutas y hortalizas
+1031,C,Procesado y conservación de patatas
+1032,C,Elaboración de zumos de frutas y hortalizas
+1039,C,Otro procesado y conservación de frutas y hortalizas
+104,C,Fabricación de aceites y grasas vegetales y animales
+1042,C,Fabricación de margarina y grasas comestibles similares
+1043,C,Fabricación de aceite de oliva
+1044,C,Fabricación de otros aceites y grasas
+105,C,Fabricación de productos lácteos y hielo comestible
+1052,C,Fabricación de helados y otros hielos comestibles
+1053,C,Fabricación de quesos
+1054,C,Preparación de leche y otros productos lácteos
+106,C,"Fabricación de productos de molinería, almidones y productos amiláceos"
+1061,C,Fabricación de productos de molinería
+1062,C,Fabricación de almidones y productos amiláceos
+107,C,Fabricación de productos de panadería y pastas alimenticias
+1071,C,Fabricación de pan y de productos frescos de panadería y pastelería
+1072,C,Fabricación de galletas y productos de panadería y pastelería de larga duración
+1073,C,Elaboración de pastas alimenticias
+108,C,Fabricación de otros productos alimenticios
+1081,C,Fabricación de azúcar
+1082,C,"Fabricación de cacao, chocolate y productos de confitería"
+1083,C,"Elaboración de café, té e infusiones"
+1084,C,"Elaboración de especias, salsas y condimentos"
+1085,C,Elaboración de platos y comidas preparados
+1086,C,Elaboración de preparados alimenticios homogeneizados y alimentos dietéticos
+1089,C,Elaboración de otros productos alimenticios n.c.o.p.
+109,C,Fabricación de productos para la alimentación animal
+1091,C,Fabricación de productos para la alimentación de animales de granja
+1092,C,Fabricación de productos para la alimentación de animales de compañía
+11,C,Fabricación de bebidas
+110,C,Fabricación de bebidas
+1101,C,"Destilación, rectificación y mezcla de bebidas alcohólicas"
+1102,C,Elaboración de vinos
+1103,C,Elaboración de sidra y otras bebidas fermentadas a partir de frutas
+1104,C,"Elaboración de otras bebidas no destiladas, procedentes de la fermentación"
+1105,C,Fabricación de cerveza
+1106,C,Fabricación de malta
+1107,C,Fabricación de bebidas no alcohólicas y aguas embotelladas
+12,C,Industria del tabaco
+120,C,Industria del tabaco
+1200,C,Industria del tabaco
+13,C,Industria textil
+131,C,Preparación e hilado de fibras textiles
+1310,C,Preparación e hilado de fibras textiles
+132,C,Fabricación de tejidos textiles
+1320,C,Fabricación de tejidos textiles
+133,C,Acabado de textiles
+1330,C,Acabado de textiles
+139,C,Fabricación de otros productos textiles
+1391,C,Fabricación de tejidos de punto
+1392,C,Fabricación de textiles para el hogar y artículos de decoración confeccionados
+1393,C,Fabricación de alfombras y moquetas
+1394,C,"Fabricación de cuerdas, cordeles, bramantes y redes"
+1395,C,Fabricación de telas no tejidas y artículos confeccionados con ellas
+1396,C,Fabricación de otros productos textiles de uso técnico e industrial
+1399,C,Fabricación de otros productos textiles n.c.o.p.
+14,C,Confección de prendas de vestir
+141,C,Confección de prendas de vestir de punto
+1410,C,Confección de prendas de vestir de punto
+142,C,Confección de otras prendas de vestir y accesorios
+1421,C,Confección de prendas de vestir exteriores
+1422,C,Confección de ropa interior
+1423,C,Confección de ropa de trabajo
+1424,C,Confección de prendas de vestir de cuero y peletería
+1429,C,Confección de otras prendas de vestir y accesorios n.c.o.p.
+15,C,Industria del cuero y productos relacionados de otros materiales
+151,C,"Preparación, teñido y curtido de cueros y pieles; fabricación de artículos de marroquinería, viaje y de guarnicionería y talabartería"
+1511,C,"Preparación, curtido y teñido de cueros y pieles"
+1512,C,"Fabricación de artículos de marroquinería, viaje y de guarnicionería y talabartería de cualquier material"
+152,C,Fabricación de calzado
+1520,C,Fabricación de calzado
+16,C,"Industria de la madera y del corcho, excepto muebles; cestería y espartería"
+161,C,Aserrado y cepillado de la madera; transformación y acabado de la madera
+1611,C,Aserrado y cepillado de la madera
+1612,C,Transformación y acabado de la madera
+162,C,"Fabricación de productos de madera, corcho, cestería y espartería"
+1621,C,Fabricación de chapas y tableros de madera
+1622,C,Fabricación de suelos de madera ensamblados
+1623,C,"Fabricación de otras estructuras de madera y piezas de carpintería y ebanistería para la construcción, excepto las destinadas a construcción industrializada"
+1624,C,Fabricación de envases y embalajes de madera
+1625,C,Fabricación de puertas y ventanas de madera
+1626,C,Fabricación de combustibles sólidos a partir de biomasa vegetal
+1627,C,Acabado de productos de madera
+1628,C,"Fabricación de otros productos de madera, artículos de corcho, cestería y espartería"
+1629,C,Fabricación de otras estructuras de madera y piezas de carpintería y ebanistería destinadas a la construcción industrializada
+17,C,Industria del papel
+171,C,"Fabricación de pasta papelera, papel y cartón"
+1711,C,Fabricación de pasta papelera
+1712,C,Fabricación de papel y cartón
+172,C,Fabricación de artículos de papel y de cartón
+1721,C,Fabricación de papel y cartón ondulados y de envases y embalajes de papel y cartón
+1722,C,"Fabricación de artículos de papel y cartón para uso doméstico, sanitario e higiénico"
+1723,C,Fabricación de artículos de papelería
+1724,C,Fabricación de papeles pintados
+1725,C,Fabricación de otros artículos de papel y cartón
+18,C,Artes gráficas y reproducción de soportes grabados
+181,C,Artes gráficas y servicios relacionados
+1811,C,Impresión de periódicos
+1812,C,Otras actividades de impresión y artes gráficas
+1813,C,Servicios de preimpresión y preparación de soportes
+1814,C,Encuadernación y servicios relacionados
+182,C,Reproducción de soportes grabados
+1820,C,Reproducción de soportes grabados
+19,C,Coquerías y refino de petróleo
+191,C,Coquerías
+1910,C,Coquerías
+192,C,Refino de petróleo y de combustibles fósiles
+1920,C,Refino de petróleo y de combustibles fósiles
+20,C,Industria química
+201,C,"Fabricación de productos químicos básicos, compuestos nitrogenados, fertilizantes, plásticos y caucho sintético en formas primarias"
+2011,C,Fabricación de gases industriales
+2012,C,Fabricación de colorantes y pigmentos
+2013,C,Fabricación de otros productos básicos de química inorgánica
+2014,C,Fabricación de otros productos básicos de química orgánica
+2015,C,Fabricación de fertilizantes y compuestos nitrogenados
+2016,C,Fabricación de plásticos en formas primarias
+2017,C,Fabricación de caucho sintético en formas primarias
+202,C,"Fabricación de pesticidas, desinfectantes y otros productos agroquímicos"
+2020,C,"Fabricación de pesticidas, desinfectantes y otros productos agroquímicos"
+203,C,"Fabricación de pinturas, barnices y revestimientos similares, tintas de imprenta y masillas"
+2030,C,"Fabricación de pinturas, barnices y revestimientos similares, tintas de imprenta y masillas"
+204,C,"Fabricación de artículos de lavado, limpieza y abrillantamiento"
+2041,C,"Fabricación de jabones, detergentes y otros artículos de limpieza y abrillantamiento"
+2042,C,Fabricación de productos de perfumería y cosmética
+205,C,Fabricación de otros productos químicos
+2051,C,Fabricación de biocombustibles líquidos
+2059,C,Fabricación de otros productos químicos n.c.o.p.
+206,C,Fabricación de fibras artificiales y sintéticas
+2060,C,Fabricación de fibras artificiales y sintéticas
+21,C,Fabricación de productos farmacéuticos
+211,C,Fabricación de productos farmacéuticos de base
+2110,C,Fabricación de productos farmacéuticos de base
+212,C,Fabricación de especialidades farmacéuticas
+2120,C,Fabricación de especialidades farmacéuticas
+22,C,Fabricación de productos de caucho y plásticos
+221,C,Fabricación de productos de caucho
+2211,C,"Fabricación, recauchutado y reconstrucción de neumáticos de caucho y fabricación de cámaras"
+2212,C,Fabricación de otros productos de caucho
+222,C,Fabricación de productos de plástico
+2221,C,"Fabricación de placas, hojas, tubos y perfiles de plástico"
+2222,C,Fabricación de envases y embalajes de plástico
+2223,C,Fabricación de puertas y ventanas de plástico
+2224,C,Fabricación de productos de plástico para la construcción
+2225,C,Transformación y acabado de productos de plástico
+2226,C,Fabricación de otros productos de plástico
+23,C,Fabricación de otros productos minerales no metálicos
+231,C,Fabricación de vidrio y productos de vidrio
+2311,C,Fabricación de vidrio plano
+2312,C,Manipulado y transformación de vidrio plano
+2313,C,Fabricación de vidrio hueco
+2314,C,Fabricación de fibra de vidrio
+2315,C,"Fabricación y manipulado de otro vidrio, incluido el vidrio técnico"
+232,C,Fabricación de productos cerámicos refractarios
+2320,C,Fabricación de productos cerámicos refractarios
+233,C,Fabricación de productos cerámicos para la construcción
+2331,C,Fabricación de azulejos y baldosas de cerámica
+2332,C,"Fabricación de ladrillos, tejas y productos de tierras cocidas para la construcción"
+234,C,Fabricación de otros productos cerámicos
+2341,C,Fabricación de artículos cerámicos de uso doméstico y ornamental
+2342,C,Fabricación de aparatos sanitarios cerámicos
+2343,C,Fabricación de aisladores y piezas aislantes de material cerámico
+2344,C,Fabricación de otros productos cerámicos de uso técnico
+2345,C,Fabricación de otros productos cerámicos
+235,C,"Fabricación de cemento, cal y yeso"
+2351,C,Fabricación de cemento
+2352,C,Fabricación de cal y yeso
+236,C,"Fabricación de elementos de hormigón, cemento y yeso"
+2362,C,Fabricación de elementos de yeso para la construcción
+2363,C,Fabricación de hormigón fresco
+2364,C,Fabricación de mortero
+2365,C,Fabricación de fibrocemento
+2366,C,"Fabricación de otros productos de hormigón, yeso y cemento"
+2367,C,Fabricación de elementos de hormigón para la construcción no industrializada
+2368,C,Fabricación de elementos de hormigón para la construcción industrializada
+237,C,"Corte, tallado y acabado de la piedra"
+2370,C,"Corte, tallado y acabado de la piedra"
+239,C,Fabricación de productos abrasivos y productos minerales no metálicos n.c.o.p.
+2391,C,Fabricación de productos abrasivos
+2399,C,Fabricación de otros productos minerales no metálicos n.c.o.p.
+24,C,Metalurgia
+241,C,"Fabricación de productos básicos de hierro, acero y ferroaleaciones"
+2410,C,"Fabricación de productos básicos de hierro, acero y ferroaleaciones"
+242,C,"Fabricación de tubos, tuberías, perfiles huecos y sus accesorios, de acero"
+2420,C,"Fabricación de tubos, tuberías, perfiles huecos y sus accesorios, de acero"
+243,C,Fabricación de otros productos de primera transformación del acero
+2431,C,Estirado en frío
+2432,C,Laminado en frío
+2433,C,Producción de perfiles en frío por conformación con plegado
+2434,C,Trefilado en frío
+244,C,Producción de metales preciosos y de otros metales no férreos
+2441,C,Producción de metales preciosos
+2442,C,Producción de aluminio
+2443,C,"Producción de plomo, zinc y estaño"
+2444,C,Producción de cobre
+2445,C,Producción de otros metales no férreos
+2446,C,Procesamiento de combustibles nucleares
+245,C,Fundición de metales
+2451,C,Fundición de hierro
+2452,C,Fundición de acero
+2453,C,Fundición de metales ligeros
+2454,C,Fundición de otros metales no férreos
+25,C,"Fabricación de productos metálicos, excepto maquinaria y equipo"
+251,C,Fabricación de elementos metálicos para la construcción
+2512,C,Fabricación de puertas y ventanas de metal
+2513,C,"Fabricación de estructuras metálicas y sus componentes, excepto las destinadas a construcción industrializada"
+2514,C,Fabricación de estructuras metálicas y sus componentes destinadas a construcción industrializada
+252,C,"Fabricación de cisternas, grandes depósitos y contenedores de metal"
+2521,C,"Fabricación de radiadores, generadores de vapor y calderas para calefacción central"
+2522,C,"Fabricación de otras cisternas, grandes depósitos y contenedores de metal"
+253,C,Fabricación de armas y municiones
+2530,C,Fabricación de armas y municiones
+254,C,Forja y modelado de metales y metalurgia de polvos
+2540,C,Forja y modelado de metales y metalurgia de polvos
+255,C,"Tratamiento, revestimiento y mecanizado de metales"
+2551,C,Revestimiento de metales
+2552,C,Tratamiento térmico de metales
+2553,C,Mecanizado de metales
+256,C,"Fabricación de artículos de cuchillería y cubertería, herramientas y ferretería"
+2561,C,Fabricación de artículos de cuchillería y cubertería
+2562,C,Fabricación de cerraduras y herrajes
+2563,C,Fabricación de herramientas
+259,C,Fabricación de otros productos metálicos
+2591,C,Fabricación de bidones y toneles de hierro o acero
+2592,C,Fabricación de envases y embalajes metálicos ligeros
+2593,C,"Fabricación de productos de alambre, cadenas y muelles"
+2594,C,Fabricación de pernos y productos de tornillería
+2599,C,Fabricación de otros productos metálicos n.c.o.p.
+26,C,"Fabricación de productos informáticos, electrónicos y ópticos"
+261,C,Fabricación de componentes electrónicos y circuitos impresos ensamblados
+2611,C,Fabricación de componentes electrónicos
+2612,C,Fabricación de circuitos impresos ensamblados
+262,C,Fabricación de ordenadores y equipos periféricos
+2620,C,Fabricación de ordenadores y equipos periféricos
+263,C,Fabricación de equipos de telecomunicaciones
+2630,C,Fabricación de equipos de telecomunicaciones
+264,C,Fabricación de productos electrónicos de consumo
+2640,C,Fabricación de productos electrónicos de consumo
+265,C,Fabricación de instrumentos de verificación de medidas y relojes
+2651,C,"Fabricación de instrumentos y aparatos de medida, verificación y navegación"
+2652,C,Fabricación de relojes
+266,C,"Fabricación de equipos de radiación, electromédicos y electroterapéuticos"
+2660,C,"Fabricación de equipos de radiación, electromédicos y electroterapéuticos"
+267,C,"Fabricación de instrumentos ópticos, soportes magnéticos y ópticos y equipos fotográficos"
+2670,C,"Fabricación de instrumentos ópticos, soportes magnéticos y ópticos y equipos fotográficos"
+27,C,Fabricación de material y equipo eléctrico
+271,C,"Fabricación de motores, generadores y transformadores eléctricos, y de aparatos de distribución y control eléctrico"
+2711,C,"Fabricación de motores, generadores y transformadores eléctricos"
+2712,C,Fabricación de aparatos de distribución y control eléctrico
+272,C,Fabricación de pilas y acumuladores eléctricos
+2720,C,Fabricación de pilas y acumuladores eléctricos
+273,C,Fabricación de cables y dispositivos de cableado
+2731,C,Fabricación de cables de fibra óptica
+2732,C,Fabricación de otros hilos y cables electrónicos y eléctricos
+2733,C,Fabricación de dispositivos de cableado
+274,C,Fabricación de equipos de iluminación
+2740,C,Fabricación de equipos de iluminación
+275,C,Fabricación de aparatos domésticos
+2751,C,Fabricación de electrodomésticos
+2752,C,Fabricación de aparatos domésticos no eléctricos
+279,C,Fabricación de otro material y equipo eléctrico
+2790,C,Fabricación de otro material y equipo eléctrico
+28,C,Fabricación de maquinaria y equipo n.c.o.p.
+281,C,Fabricación de maquinaria de uso general
+2811,C,"Fabricación de motores y turbinas, excepto los destinados a aeronaves, vehículos automóviles y ciclomotores"
+2812,C,Fabricación de equipos de transmisión hidráulica y neumática
+2813,C,Fabricación de otras bombas y compresores
+2814,C,Fabricación de otra grifería y válvulas
+2815,C,"Fabricación de cojinetes, engranajes y órganos mecánicos de transmisión"
+282,C,Fabricación de otra maquinaria de uso general
+2821,C,"Fabricación de hornos, quemadores y equipos de calefacción doméstica permanente"
+2822,C,Fabricación de maquinaria de elevación y manipulación
+2823,C,"Fabricación de máquinas y equipos de oficina, excepto equipos informáticos"
+2824,C,Fabricación de herramientas eléctricas manuales
+2825,C,Fabricación de equipos de aire acondicionado no domésticos
+2829,C,Fabricación de otra maquinaria de uso general n.c.o.p.
+283,C,Fabricación de maquinaria agraria y forestal
+2830,C,Fabricación de maquinaria agraria y forestal
+284,C,Fabricación de maquinaria para el conformado de metales y de máquinas herramienta
+2841,C,Fabricación de maquinaria para el conformado de metales y de otras máquinas herramienta para trabajar el metal
+2842,C,Fabricación de otras máquinas herramienta
+289,C,Fabricación de otra maquinaria para usos específicos
+2891,C,Fabricación de maquinaria para la industria metalúrgica
+2892,C,Fabricación de maquinaria para las industrias extractivas y de la construcción
+2893,C,"Fabricación de maquinaria para la industria de la alimentación, bebidas y tabaco"
+2894,C,"Fabricación de maquinaria para las industrias textil, de la confección y del cuero"
+2895,C,Fabricación de maquinaria para la industria del papel y del cartón
+2896,C,Fabricación de maquinaria para las industrias del plástico y del caucho
+2897,C,Fabricación de maquinaria de fabricación aditiva
+2899,C,Fabricación de otra maquinaria para usos específicos n.c.o.p.
+29,C,"Fabricación de vehículos de motor, remolques y semirremolques"
+291,C,Fabricación de vehículos de motor
+2910,C,Fabricación de vehículos de motor
+292,C,Fabricación de carrocerías para vehículos de motor; fabricación de remolques y semirremolques
+2920,C,Fabricación de carrocerías para vehículos de motor; fabricación de remolques y semirremolques
+293,C,Fabricación de repuestos y accesorios de vehículos de motor
+2931,C,Fabricación de equipos eléctricos y electrónicos para vehículos de motor
+2932,C,"Fabricación de otros componentes, piezas y accesorios para vehículos de motor"
+30,C,Fabricación de otro material de transporte
+301,C,Construcción naval
+3011,C,Construcción de buques civiles y estructuras flotantes
+3012,C,Construcción de embarcaciones de recreo y deporte
+3013,C,Construcción de embarcaciones y buques militares
+302,C,Fabricación de locomotoras y material ferroviario
+3020,C,Fabricación de locomotoras y material ferroviario
+303,C,Construcción aeronáutica y espacial y su maquinaria
+3031,C,Construcción aeronáutica y espacial civil y su maquinaria
+3032,C,Construcción aeronáutica y espacial militar y su maquinaria
+304,C,Fabricación de vehículos militares de combate
+3040,C,Fabricación de vehículos militares de combate
+309,C,Fabricación de otro material de transporte n.c.o.p.
+3091,C,Fabricación de motocicletas
+3092,C,Fabricación de bicicletas y de vehículos para personas con discapacidad
+3099,C,Fabricación de otro material de transporte n.c.o.p.
+31,C,Fabricación de muebles
+310,C,Fabricación de muebles
+3100,C,Fabricación de muebles
+32,C,Otras industrias manufactureras
+321,C,"Fabricación de artículos de joyería, bisutería y similares"
+3211,C,Fabricación de monedas
+3212,C,Fabricación de artículos de joyería y artículos similares
+3213,C,Fabricación de artículos de bisutería y artículos similares
+322,C,Fabricación de instrumentos musicales
+3220,C,Fabricación de instrumentos musicales
+323,C,Fabricación de artículos de deporte
+3230,C,Fabricación de artículos de deporte
+324,C,Fabricación de juegos y juguetes
+3240,C,Fabricación de juegos y juguetes
+325,C,Fabricación de instrumentos y suministros médicos y odontológicos
+3250,C,Fabricación de instrumentos y suministros médicos y odontológicos
+329,C,Industrias manufactureras n.c.o.p.
+3291,C,"Fabricación de escobas, brochas y cepillos"
+3299,C,Otras industrias manufactureras n.c.o.p.
+33,C,"Reparación, mantenimiento e instalación de maquinaria y equipos"
+331,C,"Reparación y mantenimiento de productos metálicos, maquinaria y equipos"
+3311,C,Reparación y mantenimiento de productos metálicos
+3312,C,Reparación y mantenimiento de maquinaria
+3313,C,Reparación y mantenimiento de equipos electrónicos y ópticos
+3314,C,Reparación y mantenimiento de equipos eléctricos
+3315,C,Reparación y mantenimiento de buques y embarcaciones civiles
+3316,C,Reparación y mantenimiento aeronáutico y espacial civil
+3317,C,Reparación y mantenimiento de otro material de transporte civil
+3318,C,"Reparación y mantenimiento de vehículos de combate, buques, embarcaciones, vehículos aéreos y espaciales militares"
+3319,C,Reparación y mantenimiento de otros equipos
+332,C,Instalación de máquinas y equipos industriales
+3320,C,Instalación de máquinas y equipos industriales
+D,D,"SUMINISTRO DE ENERGÍA ELÉCTRICA, GAS, VAPOR Y AIRE ACONDICIONADO"
+35,D,"Suministro de energía eléctrica, gas, vapor y aire acondicionado"
+351,D,"Producción, transporte y distribución de energía eléctrica"
+3511,D,Producción de energía eléctrica a partir de fuentes no renovables
+3512,D,Producción de energía eléctrica a partir de fuentes renovables
+3513,D,Transporte de energía eléctrica
+3514,D,Distribución de energía eléctrica
+3515,D,Comercio de energía eléctrica
+3516,D,Almacenamiento de energía eléctrica
+352,D,Producción de gas y distribución por tubería de combustibles gaseosos
+3521,D,Producción de gas
+3522,D,Distribución por tubería de combustibles gaseosos
+3523,D,Comercio de gas por tuberías
+3524,D,Almacenamiento de gas como parte de los servicios de suministro de la red
+353,D,Suministro de vapor y aire acondicionado
+3530,D,Suministro de vapor y aire acondicionado
+354,D,Actividades de intermediación de energía eléctrica y gas natural
+3540,D,Actividades de intermediación de energía eléctrica y gas natural
+E,E,"SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN"
+36,E,"Captación, depuración y distribución de agua"
+360,E,"Captación, depuración y distribución de agua"
+3600,E,"Captación, depuración y distribución de agua"
+37,E,Recogida y tratamiento de aguas residuales
+370,E,Recogida y tratamiento de aguas residuales
+3700,E,Recogida y tratamiento de aguas residuales
+38,E,"Actividades de recogida, tratamiento y eliminación de residuos"
+381,E,Recogida de residuos
+3811,E,Recogida de residuos no peligrosos
+3812,E,Recogida de residuos peligrosos
+382,E,Valorización de residuos
+3821,E,Valorización de materiales
+3822,E,Valorización energética
+3823,E,Otra valorización de residuos
+383,E,Eliminación de residuos sin valorización
+3831,E,Incineración sin valorización energética
+3832,E,Depósito en vertederos o almacenamiento permanente
+3833,E,Otra eliminación de residuos
+39,E,Actividades de descontaminación y otros servicios de gestión de residuos
+390,E,Actividades de descontaminación y otros servicios de gestión de residuos
+3900,E,Actividades de descontaminación y otros servicios de gestión de residuos
+F,F,CONSTRUCCIÓN
+41,F,Construcción de edificios
+410,F,Construcción de edificios
+4101,F,Construcción de edificios residenciales
+4102,F,Construcción de edificios no residenciales
+42,F,Ingeniería civil
+421,F,"Construcción de carreteras y vías férreas, puentes y túneles"
+4211,F,Construcción de carreteras y autopistas
+4212,F,Construcción de vías férreas de superficie y subterráneas
+4213,F,Construcción de puentes y túneles
+422,F,Construcción de redes
+4221,F,Construcción de redes para fluidos
+4222,F,Construcción de redes eléctricas y de telecomunicaciones
+429,F,Construcción de otros proyectos de ingeniería civil
+4291,F,Obras hidráulicas
+4299,F,Construcción de otros proyectos de ingeniería civil n.c.o.p.
+43,F,Actividades de construcción especializada
+431,F,Demolición y preparación de terrenos
+4311,F,Demolición
+4312,F,Preparación de terrenos
+4313,F,Perforaciones y sondeos
+432,F,"Instalaciones eléctricas, de fontanería y otras instalaciones en obras de construcción"
+4321,F,Instalaciones eléctricas
+4322,F,"Fontanería, instalación de sistemas de calefacción y aire acondicionado"
+4323,F,Instalación de aislamientos
+4324,F,Otras instalaciones en obras de construcción
+433,F,Acabado de edificios
+4331,F,Revocamiento
+4332,F,Instalación de carpintería
+4333,F,Revestimiento de suelos y paredes
+4334,F,Pintura y acristalamiento
+4335,F,Otros acabados de edificios
+434,F,Actividades de construcción especializada en la construcción de edificios
+4341,F,Construcción de cubiertas
+4342,F,Otras actividades de construcción especializada en la construcción de edificios
+435,F,Actividades de construcción especializada en ingeniería civil
+4350,F,Actividades de construcción especializada en ingeniería civil
+436,F,Actividades de intermediación para servicios de construcción especializada
+4360,F,Actividades de intermediación para servicios de construcción especializada
+439,F,Otras actividades de construcción especializada
+4391,F,Actividades de mampostería y albañilería
+4399,F,Otras actividades de construcción especializada n.c.o.p.
+G,G,COMERCIO AL POR MAYOR Y AL POR MENOR
+46,G,Comercio al por mayor
+461,G,Intermediarios del comercio al por mayor
+4611,G,"Actividades de intermediarios del comercio al por mayor de materias primas agrarias, animales vivos, materias primas textiles y productos semielaborados"
+4612,G,"Actividades de intermediarios del comercio al por mayor de combustibles, minerales, metales y productos químicos industriales"
+4613,G,Actividades de intermediarios del comercio al por mayor de la madera y materiales de construcción
+4614,G,"Actividades de intermediarios del comercio al por mayor de maquinaria, equipo industrial, embarcaciones y aeronaves"
+4615,G,"Actividades de intermediarios del comercio al por mayor de muebles, artículos para el hogar y ferretería"
+4616,G,"Actividades de intermediarios del comercio al por mayor de textiles, prendas de vestir, peletería, calzado y artículos de cuero"
+4617,G,"Actividades de intermediarios del comercio al por mayor de productos alimenticios, bebidas y tabaco"
+4618,G,Actividades de intermediarios del comercio al por mayor de otros productos específicos
+4619,G,Actividades de los agentes del comercio al por mayor no especializado
+462,G,Comercio al por mayor de materias primas agrarias y de animales vivos
+4621,G,"Comercio al por mayor de cereales, tabaco en rama, simientes y alimentos para animales"
+4622,G,Comercio al por mayor de flores y plantas
+4623,G,Comercio al por mayor de animales vivos
+4624,G,Comercio al por mayor de cueros y pieles
+463,G,"Comercio al por mayor de productos alimenticios, bebidas y tabaco"
+4631,G,Comercio al por mayor de frutas y hortalizas
+4632,G,"Comercio al por mayor de carne, productos cárnicos; pescado y productos del pescado"
+4633,G,"Comercio al por mayor de productos lácteos, huevos, aceites y grasas comestibles"
+4634,G,Comercio al por mayor de bebidas
+4635,G,Comercio al por mayor de productos del tabaco
+4636,G,"Comercio al por mayor de azúcar, chocolate y confitería"
+4637,G,"Comercio al por mayor de café, té, cacao y especias"
+4638,G,Comercio al por mayor de otros alimentos
+4639,G,"Comercio al por mayor, no especializado, de productos alimenticios, bebidas y tabaco"
+464,G,Comercio al por mayor de artículos de uso doméstico
+4641,G,Comercio al por mayor de textiles
+4642,G,Comercio al por mayor de prendas de vestir y calzado
+4643,G,Comercio al por mayor de aparatos electrodomésticos
+4644,G,"Comercio al por mayor de porcelana, cristalería y artículos de limpieza"
+4645,G,Comercio al por mayor de productos de perfumería y cosmética
+4646,G,Comercio al por mayor de productos farmacéuticos y médicos
+4647,G,"Comercio al por mayor de muebles para el hogar, oficinas y establecimientos comerciales, alfombras y aparatos de iluminación"
+4648,G,Comercio al por mayor de artículos de relojería y joyería
+4649,G,Comercio al por mayor de otros artículos de uso doméstico
+465,G,Comercio al por mayor de equipos para las tecnologías de la información y las comunicaciones
+4650,G,Comercio al por mayor de equipos para las tecnologías de la información y las comunicaciones
+466,G,"Comercio al por mayor de otra maquinaria, equipos y suministros"
+4661,G,"Comercio al por mayor de maquinaria, equipos y suministros agrícolas"
+4662,G,Comercio al por mayor de máquinas herramienta
+4663,G,"Comercio al por mayor de maquinaria para la minería, la construcción y la ingeniería civil"
+4664,G,Comercio al por mayor de otra maquinaria y equipo
+467,G,"Comercio al por mayor de vehículos de motor, motocicletas y sus repuestos y accesorios"
+4671,G,Comercio al por mayor de vehículos de motor
+4672,G,Comercio al por mayor de repuestos y accesorios de vehículos de motor
+4673,G,"Comercio al por mayor de motocicletas, y repuestos y accesorios de motocicletas"
+468,G,Otro comercio al por mayor especializado
+4681,G,"Comercio al por mayor de combustibles sólidos, líquidos y gaseosos, y productos similares"
+4682,G,Comercio al por mayor de metales y minerales metálicos
+4683,G,"Comercio al por mayor de madera, materiales de construcción y aparatos sanitarios"
+4684,G,"Comercio al por mayor de equipos y suministros de ferretería, fontanería y calefacción"
+4685,G,Comercio al por mayor de productos químicos
+4686,G,Comercio al por mayor de otros productos semielaborados
+4687,G,Comercio al por mayor de chatarra y productos de desecho
+4689,G,Otro comercio al por mayor especializado n.c.o.p.
+469,G,Comercio al por mayor no especializado
+4690,G,Comercio al por mayor no especializado
+47,G,Comercio al por menor
+471,G,Comercio al por menor no especializado
+4711,G,"Comercio al por menor no especializado con predominio de productos alimenticios, bebidas y tabaco"
+4712,G,Otro comercio al por menor no especializado
+472,G,"Comercio al por menor de productos alimenticios, bebidas y tabaco"
+4721,G,Comercio al por menor de frutas y verduras
+4722,G,Comercio al por menor de carne y productos cárnicos
+4723,G,Comercio al por menor de pescados y mariscos
+4724,G,"Comercio al por menor de pan, productos de panadería y confitería"
+4725,G,Comercio al por menor de bebidas
+4726,G,Comercio al por menor de productos de tabaco
+4727,G,Comercio al por menor de otros productos alimenticios
+473,G,Comercio al por menor de combustible para la automoción
+4730,G,Comercio al por menor de combustible para la automoción
+474,G,Comercio al por menor de equipos para las tecnologías de la información y las comunicaciones
+4740,G,Comercio al por menor de equipos para las tecnologías de la información y las comunicaciones
+475,G,Comercio al por menor de otros artículos de uso doméstico
+4751,G,Comercio al por menor de textiles
+4752,G,"Comercio al por menor de ferretería, materiales de construcción, pinturas y vidrio"
+4753,G,"Comercio al por menor de alfombras, moquetas y revestimientos de paredes y suelos"
+4754,G,Comercio al por menor de aparatos electrodomésticos
+4755,G,"Comercio al por menor de muebles, aparatos de iluminación, vajilla y otros artículos de uso doméstico"
+476,G,Comercio al por menor de artículos culturales y recreativos
+4761,G,Comercio al por menor de libros
+4762,G,Comercio al por menor de periódicos y otras publicaciones periódicas y artículos de papelería
+4763,G,Comercio al por menor de artículos deportivos
+4764,G,Comercio al por menor de juegos y juguetes
+4769,G,Comercio al por menor de artículos culturales y recreativos n.c.o.p.
+477,G,"Comercio al por menor de otros artículos, excepto vehículos de motor y motocicletas"
+4771,G,Comercio al por menor de prendas de vestir
+4772,G,Comercio al por menor de calzado y artículos de cuero
+4773,G,Comercio al por menor de productos farmacéuticos
+4774,G,Comercio al por menor de artículos médicos y ortopédicos
+4775,G,Comercio al por menor de productos de cosmética e higiene
+4776,G,"Comercio al por menor de flores, plantas, fertilizantes, animales de compañía y alimentos para estos"
+4777,G,Comercio al por menor de artículos de relojería y joyería
+4778,G,Comercio al por menor de otros productos nuevos
+4779,G,Comercio al por menor de artículos de segunda mano
+478,G,"Comercio al por menor de vehículos de motor, motocicletas y sus repuestos y accesorios"
+4781,G,Comercio al por menor de vehículos de motor
+4782,G,Comercio al por menor de repuestos y accesorios de vehículos de motor
+4783,G,"Comercio al por menor de motocicletas, y repuestos y accesorios de motocicletas"
+479,G,Actividades de servicios de intermediación para el comercio al por menor
+4791,G,Actividades de servicios de intermediación para el comercio al por menor no especializado
+4792,G,Actividades de servicios de intermediación para el comercio al por menor especializado
+H,H,TRANSPORTE Y ALMACENAMIENTO
+49,H,Transporte terrestre y por tubería
+491,H,Transporte de pasajeros por ferrocarril
+4911,H,Transporte pesado de pasajeros por ferrocarril
+4912,H,Otro transporte de pasajeros por ferrocarril
+492,H,Transporte de mercancías por ferrocarril
+4920,H,Transporte de mercancías por ferrocarril
+493,H,Otro transporte terrestre de pasajeros
+4931,H,Transporte regular de pasajeros por carretera
+4932,H,Transporte no regular de pasajeros por carretera
+4933,H,Servicios de transporte de pasajeros bajo demanda en vehículos con conductor
+4934,H,Transporte de pasajeros en teleféricos y remontes
+4939,H,Otros tipos de transporte terrestre de pasajeros n.c.o.p.
+494,H,Transporte de mercancías por carretera y servicios de mudanza
+4941,H,Transporte de mercancías por carretera
+4942,H,Servicios de mudanzas
+495,H,Transporte por tubería
+4950,H,Transporte por tubería
+50,H,Transporte marítimo y por vías navegables interiores
+501,H,Transporte marítimo de pasajeros
+5010,H,Transporte marítimo de pasajeros
+502,H,Transporte marítimo de mercancías
+5020,H,Transporte marítimo de mercancías
+503,H,Transporte de pasajeros por vías navegables interiores
+5030,H,Transporte de pasajeros por vías navegables interiores
+504,H,Transporte de mercancías por vías navegables interiores
+5040,H,Transporte de mercancías por vías navegables interiores
+51,H,Transporte aéreo
+511,H,Transporte aéreo de pasajeros
+5110,H,Transporte aéreo de pasajeros
+512,H,Transporte aéreo de mercancías y transporte espacial
+5121,H,Transporte aéreo de mercancías
+5122,H,Transporte espacial
+52,H,"Depósito, almacenamiento y actividades auxiliares del transporte"
+521,H,Depósito y almacenamiento
+5210,H,Depósito y almacenamiento
+522,H,Actividades auxiliares del transporte
+5221,H,Actividades auxiliares del transporte terrestre
+5222,H,Actividades auxiliares del transporte marítimo y por vías navegables interiores
+5223,H,Actividades auxiliares del transporte aéreo
+5224,H,Manipulación de mercancías
+5225,H,Actividades de servicios logísticos
+5226,H,Otras actividades auxiliares del transporte
+523,H,Actividades de intermediación para el transporte
+5231,H,Actividades de intermediación para el transporte de mercancías
+5232,H,Actividades de intermediación para el transporte de pasajeros
+53,H,Actividades postales y de mensajería
+531,H,Actividades postales sometidas a la obligación del servicio universal
+5310,H,Actividades postales sometidas a la obligación del servicio universal
+532,H,Otras actividades postales y de mensajería
+5320,H,Otras actividades postales y de mensajería
+533,H,Servicios de intermediación para las actividades postales y de mensajería
+5330,H,Servicios de intermediación para las actividades postales y de mensajería
+I,I,HOSTELERÍA
+55,I,Servicios de alojamiento
+551,I,Hoteles y alojamientos similares
+5510,I,Hoteles y alojamientos similares
+552,I,Alojamientos turísticos y otros alojamientos de corta estancia
+5520,I,Alojamientos turísticos y otros alojamientos de corta estancia
+553,I,Campings y aparcamientos para caravanas
+5530,I,Campings y aparcamientos para caravanas
+554,I,Actividades de intermediación para los servicios de alojamiento
+5540,I,Actividades de intermediación para los servicios de alojamiento
+559,I,Otros servicios de alojamiento
+5590,I,Otros servicios de alojamiento
+56,I,Servicios de comidas y bebidas
+561,I,Restaurantes y puestos de comidas
+5611,I,Restaurantes
+5612,I,Puestos de comidas
+562,I,Servicios de catering y otros servicios de comidas
+5621,I,Servicios ocasionales de catering
+5622,I,Servicios regulares de catering y otros servicios de comidas
+563,I,Servicios de bebidas
+5630,I,Servicios de bebidas
+564,I,Actividades de intermediación para los servicios de comidas y bebidas
+5640,I,Actividades de intermediación para los servicios de comidas y bebidas
+J,J,"ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS"
+58,J,Edición
+581,J,"Edición de libros, periódicos y otras actividades editoriales, excepto la edición de programas informáticos"
+5811,J,Edición de libros
+5812,J,Edición de periódicos
+5813,J,Edición de revistas
+5819,J,"Otras actividades editoriales, excepto la edición de programas informáticos"
+582,J,Edición de programas informáticos
+5821,J,Edición de videojuegos
+5829,J,Edición de otros programas informáticos
+59,J,"Producción cinematográfica, de vídeo y de programas de televisión, grabación de sonido y edición musical"
+591,J,"Actividades cinematográficas, de vídeo y de programas de televisión"
+5912,J,"Actividades de posproducción cinematográfica, de vídeo y de programas de televisión"
+5914,J,Actividades de exhibición cinematográfica
+5915,J,Actividades de producción cinematográfica y de vídeo
+5916,J,Actividades de producción de programas de televisión
+5917,J,"Actividades de distribución cinematográfica y de vídeo, excepto de programas de televisión."
+5918,J,Actividades de distribución de programas de televisión
+592,J,Actividades de grabación de sonido y edición musical
+5920,J,Actividades de grabación de sonido y edición musical
+60,J,"Actividades de programación, radiodifusión, agencias de noticias y otras actividades de distribución de contenidos"
+601,J,Actividades de radiodifusión y distribución de audio
+6010,J,Actividades de radiodifusión y distribución de audio
+602,J,"Actividades de programación de televisión, emisión y distribución de vídeos"
+6020,J,"Actividades de programación de televisión, emisión y distribución de vídeos"
+603,J,Actividades de las agencias de noticias y otras actividades de distribución de contenidos
+6031,J,Actividades de las agencias de noticias
+6039,J,Otras actividades de distribución de contenidos
+K,K,"TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN"
+61,K,Telecomunicaciones
+611,K,"Actividades de telecomunicaciones por cable, inalámbricas y por satélite"
+6110,K,"Actividades de telecomunicaciones por cable, inalámbricas y por satélite"
+612,K,Actividades de reventa de telecomunicaciones y servicios de intermediación para telecomunicaciones
+6120,K,Actividades de reventa de telecomunicaciones y servicios de intermediación para telecomunicaciones
+619,K,Otras actividades de telecomunicaciones
+6190,K,Otras actividades de telecomunicaciones
+62,K,"Programación, consultoría y otras actividades relacionadas con la informática"
+621,K,Actividades de programación informática
+6210,K,Actividades de programación informática
+622,K,Actividades de consultoría informática y gestión de instalaciones informáticas
+6220,K,Actividades de consultoría informática y gestión de instalaciones informáticas
+629,K,Otros servicios relacionados con las tecnologías de la información y la informática
+6290,K,Otros servicios relacionados con las tecnologías de la información y la informática
+63,K,"Infraestructura informática, tratamiento de datos, hosting y otras actividades de servicios de información"
+631,K,"Infraestructura informática, procesamiento de datos, hosting y actividades relacionadas"
+6310,K,"Infraestructura informática, procesamiento de datos, hosting y actividades relacionadas"
+639,K,Actividades de portales de búsqueda en la web y otras actividades de servicios de información
+6391,K,Actividades de portales de búsqueda en la web
+6392,K,Otros servicios de información
+L,L,ACTIVIDADES FINANCIERAS Y DE SEGUROS
+64,L,"Servicios financieros, excepto seguros y fondos de pensiones"
+641,L,Intermediación monetaria
+6411,L,Banca central
+6419,L,Otra intermediación monetaria
+642,L,Actividades de sociedades holding y de sociedades instrumentales de financiación
+6421,L,Actividades de sociedades holding
+6422,L,Actividades de sociedades instrumentales de financiación
+643,L,"Actividades de inversión colectiva, de fondos y de entidades financieras similares"
+6431,L,Actividades de fondos de inversión monetarios y no monetarios
+6432,L,"Actividades de cuentas fiduciarias, patrimoniales y de agencia"
+649,L,"Otros servicios financieros, excepto seguros y fondos de pensiones"
+6491,L,Arrendamiento financiero
+6492,L,Otras actividades crediticias
+6499,L,"Otros servicios financieros, excepto seguros y fondos de pensiones n.c.o.p."
+65,L,"Seguros, reaseguros y planes de pensiones, excepto seguridad social obligatoria"
+651,L,Seguros
+6511,L,Seguros de vida
+6512,L,Seguros distintos de los seguros de vida
+652,L,Reaseguros
+6520,L,Reaseguros
+653,L,Fondos de pensiones
+6530,L,Fondos de pensiones
+66,L,Actividades auxiliares a los servicios financieros y a los seguros
+661,L,"Actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones"
+6611,L,Administración de mercados financieros
+6613,L,Actividades de financiación participativa
+6614,L,Otras actividades de intermediación en operaciones con valores y otros activos
+6619,L,"Otras actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones"
+662,L,Actividades auxiliares a seguros y fondos de pensiones
+6621,L,Evaluación de riesgos y daños
+6622,L,Actividades de agentes y corredores de seguros
+6629,L,Actividades auxiliares a seguros y fondos de pensiones n.c.o.p.
+663,L,Actividades de gestión de fondos
+6630,L,Actividades de gestión de fondos
+M,M,ACTIVIDADES INMOBILIARIAS
+68,M,Actividades inmobiliarias
+681,M,Actividades inmobiliarias por cuenta propia y promoción inmobiliaria
+6811,M,Compraventa de bienes inmobiliarios por cuenta propia
+6812,M,Promoción inmobiliaria
+682,M,Alquiler de bienes inmobiliarios por cuenta propia
+6820,M,Alquiler de bienes inmobiliarios por cuenta propia
+683,M,Actividades inmobiliarias por cuenta de terceros
+6831,M,Servicios de intermediación para actividades inmobiliarias
+6832,M,Otras actividades inmobiliarias por cuenta de terceros
+N,N,"ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+69,N,Actividades jurídicas y de contabilidad
+691,N,Actividades jurídicas
+6910,N,Actividades jurídicas
+692,N,"Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal"
+6920,N,"Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal"
+70,N,Actividades de las sedes centrales y consultoría de gestión empresarial
+701,N,Actividades de las sedes centrales
+7010,N,Actividades de las sedes centrales
+702,N,Otras actividades de consultoría de gestión empresarial
+7020,N,Otras actividades de consultoría de gestión empresarial
+71,N,Servicios técnicos de arquitectura e ingeniería; ensayos y análisis técnicos
+711,N,Servicios técnicos de arquitectura e ingeniería y otras actividades relacionadas con el asesoramiento técnico
+7111,N,Servicios técnicos de arquitectura
+7112,N,Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico
+712,N,Ensayos y análisis técnicos
+7120,N,Ensayos y análisis técnicos
+72,N,Investigación y desarrollo
+721,N,Investigación y desarrollo experimental en ciencias naturales y técnicas
+7210,N,Investigación y desarrollo experimental en ciencias naturales y técnicas
+722,N,Investigación y desarrollo experimental en ciencias sociales y humanidades
+7220,N,Investigación y desarrollo experimental en ciencias sociales y humanidades
+73,N,"Actividades de publicidad, estudios de mercado, relaciones públicas y comunicación"
+731,N,Publicidad
+7311,N,Actividades de las agencias de publicidad
+7312,N,Servicios de representación de medios de comunicación
+732,N,Estudios de mercado y realización de encuestas de opinión pública
+7320,N,Estudios de mercado y realización de encuestas de opinión pública
+733,N,Relaciones públicas y comunicación
+7330,N,Relaciones públicas y comunicación
+74,N,"Otras actividades profesionales, científicas y técnicas"
+741,N,Actividades de diseño especializado
+7411,N,Actividades de diseño de productos industriales y moda
+7412,N,Actividades de diseño gráfico y de comunicación visual
+7413,N,Actividades de diseño de interiores
+7414,N,Otras actividades de diseño especializado
+742,N,Actividades de fotografía
+7420,N,Actividades de fotografía
+743,N,Actividades de traducción e interpretación
+7430,N,Actividades de traducción e interpretación
+749,N,"Otras actividades profesionales, científicas y técnicas n.c.o.p."
+7491,N,Actividades de los agentes de patentes y de los servicios de marketing
+7499,N,"Todas las demás actividades profesionales, científicas y técnicas n.c.o.p."
+75,N,Actividades veterinarias
+750,N,Actividades veterinarias
+7500,N,Actividades veterinarias
+O,O,ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES
+77,O,Actividades de alquiler
+771,O,Alquiler de vehículos de motor
+7711,O,Alquiler de automóviles y vehículos de motor ligeros
+7712,O,Alquiler de camiones
+772,O,Alquiler de efectos personales y artículos de uso doméstico
+7721,O,Alquiler de artículos de ocio y deportivos
+7722,O,Alquiler de efectos personales y artículos de uso doméstico
+773,O,"Alquiler de otra maquinaria, equipos y bienes tangibles"
+7731,O,Alquiler de maquinaria y equipo de uso agrícola
+7732,O,Alquiler de maquinaria y equipo para la construcción e ingeniería civil
+7733,O,Alquiler de maquinaria y equipo de oficina y ordenadores
+7734,O,Alquiler de medios de navegación
+7735,O,Alquiler de medios de transporte aéreo
+7739,O,"Alquiler de otra maquinaria, equipos y bienes tangibles n.c.o.p."
+774,O,"Arrendamiento de la propiedad intelectual y productos similares, excepto obras protegidas por derechos de autor"
+7740,O,"Arrendamiento de la propiedad intelectual y productos similares, excepto obras protegidas por derechos de autor"
+775,O,Servicios de intermediación para el alquiler de bienes tangibles y de activos intangibles no financieros
+7751,O,"Servicios de intermediación para el alquiler de automóviles, autocaravanas y remolques"
+7752,O,Servicios de intermediación para el alquiler de otros bienes tangibles y de activos intangibles no financieros
+78,O,Actividades relacionadas con el empleo
+781,O,Actividades de las agencias de colocación
+7810,O,Actividades de las agencias de colocación
+782,O,Actividades de las empresas de trabajo temporal y otra provisión de recursos humanos
+7820,O,Actividades de las empresas de trabajo temporal y otra provisión de recursos humanos
+79,O,"Actividades de agencias de viajes, operadores turísticos, servicios de reservas y actividades relacionadas"
+791,O,Actividades de agencias de viajes y operadores turísticos
+7911,O,Actividades de las agencias de viajes
+7912,O,Actividades de los operadores turísticos
+799,O,Otros servicios de reservas y actividades relacionadas con los mismos
+7990,O,Otros servicios de reservas y actividades relacionadas con los mismos
+80,O,Servicios de investigación y seguridad
+800,O,Servicios de investigación y seguridad
+8001,O,Servicios de investigación y seguridad privados
+8009,O,Servicios de seguridad n.c.o.p.
+81,O,Servicios a edificios y actividades de jardinería
+811,O,Servicios integrales a edificios e instalaciones
+8110,O,Servicios integrales a edificios e instalaciones
+812,O,Actividades de limpieza
+8121,O,Limpieza general de edificios
+8122,O,Otras actividades de limpieza industrial y de edificios
+8123,O,Otras actividades de limpieza
+813,O,Actividades de jardinería
+8130,O,Actividades de jardinería
+82,O,Actividades administrativas de oficina y otras actividades auxiliares a las empresas
+821,O,Actividades administrativas y auxiliares de oficina
+8210,O,Actividades administrativas y auxiliares de oficina
+822,O,Actividades de los centros de llamadas
+8220,O,Actividades de los centros de llamadas
+823,O,Organización de convenciones y ferias de muestras
+8230,O,Organización de convenciones y ferias de muestras
+824,O,Actividades de intermediación para servicios de apoyo a las empresas n.c.o.p.
+8240,O,Actividades de intermediación para servicios de apoyo a las empresas n.c.o.p.
+829,O,Otras actividades de apoyo a las empresas n.c.o.p.
+8291,O,Actividades de las agencias de cobros y de las oficinas de crédito
+8292,O,Actividades de envasado y empaquetado
+8299,O,Otras actividades de apoyo a las empresas n.c.o.p.
+P,P,ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA
+84,P,Administración pública y defensa; seguridad social obligatoria
+841,P,"Administración pública y de la política económica, social y medioambiental"
+8411,P,Actividades generales de la administración pública
+8412,P,"Regulación de los servicios sanitarios, educativos y culturales y otros servicios sociales"
+8413,P,Regulación de la actividad económica y contribución a su mayor eficiencia
+842,P,Prestación de servicios a la comunidad en general
+8421,P,Asuntos exteriores
+8422,P,Defensa
+8423,P,Justicia
+8424,P,Orden público y seguridad
+8425,P,Servicios de extinción de incendios
+843,P,Seguridad social obligatoria
+8430,P,Seguridad social obligatoria
+Q,Q,EDUCACIÓN
+85,Q,Educación
+851,Q,Educación preprimaria
+8510,Q,Educación preprimaria
+852,Q,Educación primaria
+8520,Q,Educación primaria
+853,Q,Educación secundaria y educación postsecundaria no terciaria
+8531,Q,Educación secundaria general
+8532,Q,Educación secundaria profesional
+8533,Q,Educación postsecundaria no terciaria
+854,Q,Educación terciaria
+8541,Q,Educación universitaria
+8542,Q,Educación terciaria no universitaria
+855,Q,Otra educación
+8551,Q,Educación deportiva y recreativa
+8552,Q,Educación cultural
+8553,Q,Actividades de las escuelas de conducción y pilotaje
+8559,Q,Otra educación n.c.o.p.
+856,Q,Actividades auxiliares a la educación
+8561,Q,Actividades de servicios de intermediación para cursos y tutores
+8569,Q,Actividades auxiliares a la educación n.c.o.p.
+R,R,ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES
+86,R,Actividades sanitarias
+861,R,Actividades hospitalarias
+8610,R,Actividades hospitalarias
+862,R,Actividades médicas y odontológicas
+8621,R,Actividades de medicina general y de medicina familiar y comunitaria
+8622,R,Actividades de otras especialidades médicas
+8623,R,Actividades odontológicas
+869,R,Otras actividades sanitarias
+8691,R,Servicios de diagnóstico por la imagen y actividades de laboratorio médico
+8692,R,Transporte de pacientes en ambulancia
+8693,R,"Actividades de psicólogos y psicoterapeutas, excepto médicos"
+8694,R,Actividades de enfermería y enfermería obstétrica
+8695,R,Actividades de fisioterapia
+8696,R,"Actividades de medicina tradicional, complementaria y alternativa"
+8697,R,"Actividades de intermediación para servicios médicos, odontológicos y otros servicios sanitarios"
+8699,R,Otras actividades sanitarias n.c.o.p.
+87,R,Asistencia en establecimientos residenciales
+871,R,Asistencia en establecimientos residenciales con cuidados sanitarios
+8710,R,Asistencia en establecimientos residenciales con cuidados sanitarios
+872,R,Asistencia en establecimientos residenciales para personas que padecen una enfermedad mental o una drogodependencia o que han recibido un diagnóstico al respecto
+8720,R,Asistencia en establecimientos residenciales para personas que padecen una enfermedad mental o una drogodependencia o que han recibido un diagnóstico al respecto
+873,R,Asistencia en establecimientos residenciales para personas mayores o con discapacidad física
+8731,R,Asistencia en establecimientos residenciales para personas mayores
+8732,R,Asistencia en establecimientos residenciales para personas con discapacidad física
+879,R,Otras actividades de asistencia en establecimientos residenciales
+8791,R,Servicios de intermediación para actividades de asistencia en establecimientos residenciales
+8799,R,Otro tipo de asistencia en establecimientos residenciales n.c.o.p.
+88,R,Actividades de servicios sociales sin alojamiento
+881,R,Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad
+8811,R,Actividades de servicios sociales sin alojamiento para personas mayores
+8812,R,Actividades de servicios sociales sin alojamiento para personas con discapacidad
+889,R,Otras actividades de servicios sociales sin alojamiento
+8891,R,Actividades de cuidado diurno de niños
+8899,R,Otras actividades de servicios sociales sin alojamiento n.c.o.p.
+S,S,"ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+90,S,Actividades de creación artística y artes escénicas
+901,S,Actividades de creación artística
+9011,S,Actividades de creación literaria y composición musical
+9012,S,Actividades de creación de artes visuales
+9013,S,Otras actividades de creación artística
+902,S,Actividades de artes escénicas
+9020,S,Actividades de artes escénicas
+903,S,Actividades de apoyo a la creación artística y a las artes escénicas
+9031,S,Gestión de instalaciones para actividades artísticas y artes escénicas
+9039,S,Otras actividades de apoyo a la creación artística y a las artes escénicas
+91,S,"Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+911,S,Actividades de bibliotecas y archivos
+9111,S,Actividades de bibliotecas
+9112,S,Actividades de archivos
+912,S,"Actividades de museos, colecciones de arte, sitios históricos y monumentos"
+9121,S,Actividades de museos y de colecciones
+9122,S,Actividades de sitios históricos y monumentos
+913,S,"Conservación, restauración y otras actividades de apoyo al patrimonio cultural"
+9130,S,"Conservación, restauración y otras actividades de apoyo al patrimonio cultural"
+914,S,"Actividades de los jardines botánicos, parques zoológicos y reservas naturales"
+9141,S,Actividades de los jardines botánicos y los parques zoológicos
+9142,S,Actividades de las reservas naturales
+92,S,Actividades de juegos de azar y apuestas
+920,S,Actividades de juegos de azar y apuestas
+9200,S,Actividades de juegos de azar y apuestas
+93,S,"Actividades deportivas, recreativas y de entretenimiento"
+931,S,Actividades deportivas
+9311,S,Gestión de instalaciones deportivas
+9312,S,Actividades de los clubes deportivos
+9313,S,Actividades de los centros deportivos
+9319,S,Actividades deportivas n.c.o.p.
+932,S,Otras actividades recreativas y de entretenimiento
+9321,S,Actividades de los parques de atracciones y los parques temáticos
+9329,S,Actividades recreativas y de entretenimiento n.c.o.p.
+T,T,OTROS SERVICIOS
+94,T,Actividades asociativas
+941,T,"Actividades de organizaciones empresariales, profesionales y patronales"
+9411,T,Actividades de organizaciones empresariales y patronales
+9412,T,Actividades de organizaciones profesionales
+942,T,Actividades sindicales
+9420,T,Actividades sindicales
+949,T,Otras actividades asociativas
+9491,T,Actividades de organizaciones religiosas
+9492,T,Actividades de organizaciones políticas
+9499,T,Otras actividades asociativas n.c.o.p.
+95,T,"Reparación y mantenimiento de ordenadores, artículos personales y enseres domésticos y vehículos de motor y motocicletas"
+951,T,Reparación y mantenimiento de ordenadores y equipos de comunicación
+9510,T,Reparación y mantenimiento de ordenadores y equipos de comunicación
+952,T,Reparación y mantenimiento de efectos personales y artículos de uso doméstico
+9521,T,Reparación y mantenimiento de aparatos electrónicos de uso doméstico
+9522,T,Reparación y mantenimiento de electrodomésticos y de equipos para el hogar y el jardín
+9523,T,Reparación y mantenimiento de calzado y artículos de cuero
+9524,T,Reparación y mantenimiento de muebles y artículos de menaje
+9525,T,Reparación y mantenimiento de relojes y joyería
+9529,T,Reparación y mantenimiento de efectos personales y artículos de uso doméstico n.c.o.p.
+953,T,Reparación y mantenimiento de vehículos de motor y motocicletas
+9531,T,Reparación y mantenimiento de vehículos de motor
+9532,T,Reparación y mantenimiento de motocicletas
+954,T,"Actividades de intermediación para reparación y mantenimiento de ordenadores, artículos personales y enseres domésticos y vehículos de motor y motocicletas"
+9540,T,"Actividades de intermediación para reparación y mantenimiento de ordenadores, artículos personales y enseres domésticos y vehículos de motor y motocicletas"
+96,T,Servicios personales
+961,T,Lavado y limpieza de prendas de tela y de piel
+9610,T,Lavado y limpieza de prendas de tela y de piel
+962,T,"Peluquería, tratamientos de belleza, spas y actividades similares"
+9621,T,Peluquerías y barberías
+9622,T,Actividades de cuidados de belleza y otras actividades de tratamiento de belleza
+9623,T,"Actividades de spas, saunas y baños turcos"
+963,T,Pompas fúnebres y actividades relacionadas
+9630,T,Pompas fúnebres y actividades relacionadas
+964,T,Actividades de intermediación para servicios personales
+9640,T,Actividades de intermediación para servicios personales
+969,T,Otros servicios personales
+9691,T,Prestación de servicios personales domésticos
+9699,T,Otros servicios personales n.c.o.p.
+U,U,ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES DE PERSONAL DOMÉSTICO Y COMO PRODUCTORES DE BIENES Y SERVICIOS PARA USO PROPIO
+97,U,Actividades de los hogares como empleadores de personal doméstico
+970,U,Actividades de los hogares como empleadores de personal doméstico
+9700,U,Actividades de los hogares como empleadores de personal doméstico
+98,U,Actividades de los hogares como productores de bienes y servicios para uso propio
+981,U,Actividades de los hogares como productores de bienes para uso propio
+9810,U,Actividades de los hogares como productores de bienes para uso propio
+982,U,Actividades de los hogares como productores de servicios para uso propio
+9820,U,Actividades de los hogares como productores de servicios para uso propio
+V,V,ORGANISMOS EXTRATERRITORIALES
+99,V,Actividades de organizaciones y organismos extraterritoriales
+990,V,Actividades de organizaciones y organismos extraterritoriales
+9900,V,Actividades de organizaciones y organismos extraterritoriales

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/cache/
+data/constituciones.jsonl
+*.pyc
+.DS_Store
+data/descarga.log

@@ -1,0 +1,18 @@
+sector,nombre,sociedades,porcentaje_de_amplios
+construccion,Construcción e instalaciones,365,22.7
+comercio,Comercio y reparación de vehículos,219,13.6
+hosteleria,Hostelería y alojamiento,143,8.9
+servicios_empresa,Servicios a empresas,139,8.6
+profesionales,Servicios profesionales y técnicos,123,7.7
+inmobiliaria,Inmobiliaria,104,6.5
+tecnologia,"Tecnología, información y medios",78,4.9
+industria,Industria y fabricación,76,4.7
+ocio,"Ocio, cultura y deporte",71,4.4
+holding,Holding y gestión de patrimonio,71,4.4
+transporte,Transporte y logística,57,3.5
+agro,"Agricultura, ganadería y pesca",38,2.4
+educacion,Educación y formación,38,2.4
+personales,"Servicios personales (estética, peluquería…)",34,2.1
+salud,Salud y servicios sociales,31,1.9
+energia,"Energía, agua y residuos",11,0.7
+finanzas,Finanzas y seguros,9,0.6

@@ -1,0 +1,9 @@
+[project]
+name = "sociedades-nuevas"
+version = "0.1.0"
+description = "Qué tipo de empresas se crean en España: constituciones de sociedades del BORME, clasificadas por sector"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27"]
+
+[tool.uv]
+package = false

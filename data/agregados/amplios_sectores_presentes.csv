@@ -1,0 +1,18 @@
+sector,nombre,aparece_en_amplios,porcentaje
+comercio,Comercio y reparación de vehículos,1022,63.6
+construccion,Construcción e instalaciones,901,56.1
+inmobiliaria,Inmobiliaria,763,47.5
+industria,Industria y fabricación,723,45.0
+hosteleria,Hostelería y alojamiento,679,42.3
+profesionales,Servicios profesionales y técnicos,506,31.5
+servicios_empresa,Servicios a empresas,480,29.9
+ocio,"Ocio, cultura y deporte",363,22.6
+transporte,Transporte y logística,293,18.2
+tecnologia,"Tecnología, información y medios",289,18.0
+educacion,Educación y formación,197,12.3
+agro,"Agricultura, ganadería y pesca",177,11.0
+personales,"Servicios personales (estética, peluquería…)",117,7.3
+salud,Salud y servicios sociales,112,7.0
+finanzas,Finanzas y seguros,110,6.8
+holding,Holding y gestión de patrimonio,102,6.3
+energia,"Energía, agua y residuos",89,5.5
